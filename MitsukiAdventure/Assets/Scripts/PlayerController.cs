@@ -1,10 +1,18 @@
+
 using UnityEngine;
 using UnityEngine.InputSystem;
-
 
 public class PlayerController : MonoBehaviour
 {
     public float speed = 5f;
+
+    Rigidbody2D rb;
+    Vector2 direction;
+
+    void Start()
+    {
+        rb = GetComponent<Rigidbody2D>();
+    }
 
     void Update()
     {
@@ -26,9 +34,11 @@ public class PlayerController : MonoBehaviour
                 y = 1;
         }
 
-        Vector3 direction = new Vector3(x, y, 0);
+        direction = new Vector2(x, y).normalized;
+    }
 
-        transform.position += direction.normalized * speed * Time.deltaTime;
+    void FixedUpdate()
+    {
+        rb.MovePosition(rb.position + direction * speed * Time.fixedDeltaTime);
     }
 }
-
