@@ -3208,17 +3208,17 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u3053\u3093\u306B\u3061\u306F\uFF01\u3061\u3087\u3063\u3068\u304A\u9858\u3044\u304C\u3042\u308B\u3093\u3060\u3051\u3069\u3001\u8377\u7269\u3092\u5C4A\u3051\u3066\u304F\u308C\u306A\u3044\u304B\u306A\uFF1F"
+  m_text: "\u3053\u3093\u306B\u3061\u306F\uFF01\u3061\u3087\u3063\u3068\u304A\u9858\u3044\u304C\u3042\u308B\u3093\u3060\u3051\u3069\u3001\u8377\u7269\u3092\u5C4A\u3051\u3066\u304F\u308C\u306A\u3044\u304B\u306A\uFF1F\u3048"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: d26acb3d951e03b42a3050663d379155, type: 2}
+  m_sharedMaterial: {fileID: -233469405101931103, guid: d26acb3d951e03b42a3050663d379155, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 4278190080
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -3241,7 +3241,7 @@ MonoBehaviour:
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 33
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 256
   m_textAlignment: 65535
